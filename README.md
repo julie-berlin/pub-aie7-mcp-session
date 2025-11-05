@@ -1,4 +1,4 @@
-<p align = "center" draggable=”false” ><img src="https://github.com/AI-Maker-Space/LLM-Dev-101/assets/37101144/d1343317-fa2f-41e1-8af1-1dbb18399719"
+<p align = "center" draggable="false" ><img src="https://github.com/AI-Maker-Space/LLM-Dev-101/assets/37101144/d1343317-fa2f-41e1-8af1-1dbb18399719"
      width="200px"
      height="auto"/>
 </p>
@@ -6,6 +6,10 @@
 ## <h1 align="center" id="heading">AI Makerspace: MCP Session Repo for Session 13</h1>
 
 This project is a demonstration of the MCP (Model Context Protocol) server, which utilizes the Tavily API for web search capabilities. The server is designed to run in a standard input/output (stdio) transport mode.
+
+<a href="https://glama.ai/mcp/servers/@julie-berlin/pub-aie7-mcp-session">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@julie-berlin/pub-aie7-mcp-session/badge" alt="Tavily Web Search Server MCP server" />
+</a>
 
 ## Project Overview
 
@@ -92,7 +96,7 @@ Built a client that connects with [ExchangeRate-API](https://www.exchangerate-ap
 
 See code in this repository and screen capture of it working!
 
-<img src="Screenshot 2025-08-06 at 9.29.51 AM.png" width="599" alt="screen capture of MCP use in Cursor" />
+<img src="Screenshot 2025-08-06 at 9.29.51 AM.png" width="599" alt="screen capture of MCP use in Cursor" />
 
 ### 🏗️ Activity #2:
 
